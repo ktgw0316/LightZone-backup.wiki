@@ -34,12 +34,12 @@ Easiest way to setup one of these is, for example:
 ### Build
 To start the build:
 
-    ant -l /usr/share/ -f linux/build.xml
+    ant -lib /usr/share/java -f linux/build.xml
 
 ### Test Run
 To check if it works fine before installing:
 
-    ant -f linux/build.xml run
+    ant -lib /usr/share/java -f linux/build.xml run
 
 ### Create a tarball and install
 To create a tarball (.tar.gz) of LightZone, you need Install4J.
@@ -52,7 +52,7 @@ http://www.ej-technologies.com/download/install4j/files
 
 If you have already installed Install4J, this will create linux/LightZone.tar.gz:
 
-    ant -f linux/build.xml archive
+    ant -lib /usr/share/java -f linux/build.xml archive
 
 To install LightZone, just extract the archive on a directory where you want to place it.
 For example:
