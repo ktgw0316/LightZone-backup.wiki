@@ -7,6 +7,7 @@ Building the LightZone source requires (at least) following packages:
 - __ant__
 - __ivy__
 - __gcc__
+- __g++__
 - __make__
 - __libx11-dev__ for X11/xlib.h
 - __tidy__
@@ -16,7 +17,7 @@ Building the LightZone source requires (at least) following packages:
 
 To install these packages:
 
-    sudo aptitude install openjdk-7-jdk ant ivy gcc make libx11-dev tidy javahelp2 git subversion 
+    sudo aptitude install openjdk-7-jdk ant ivy gcc g++ make libx11-dev tidy javahelp2 git subversion 
 
 Before start the build, you have to set JAVA_HOME environment variable:
 
