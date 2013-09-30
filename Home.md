@@ -1,1 +1,1 @@
-  - [Installation instructions for beta testers](wiki/beta)
+  - [Installation instructions for beta testers](wiki/Installation instructions for beta testers)
