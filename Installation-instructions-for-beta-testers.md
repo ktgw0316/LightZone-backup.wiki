@@ -1,4 +1,3 @@
-# Installation instructions for beta testers
   - This instruction is only for Linux beta testers. If you want to install stable version, please refer [the installation instruction for stable version](https://github.com/Aries85/LightZone/wiki/LightZone-4.0.0).
   - You don't have to remove settings for stable version to install the testing version. If you have both settings for stable and testing, the newest package will always overwrite older one. For example, 4.1.0 (stable) overwrites 4.1.0~beta1 (testing). 
 
