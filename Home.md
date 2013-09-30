@@ -1,1 +1,1 @@
-Welcome to the LightZone wiki!
+  - [Installation instructions for beta testers](wiki/beta)
