@@ -1,5 +1,6 @@
   - This instruction is only for Linux beta testers. If you want to install stable version, please refer [the installation instruction for stable version](https://github.com/Aries85/LightZone/wiki/LightZone-4.0.0).
   - You don't have to remove settings for stable version to install the testing version. If you have both settings for stable and testing, the newest package will always overwrite older one. For example, 4.1.0 (stable) overwrites 4.1.0~beta1 (testing). 
+  - **UPDATE:** The beta packages for CentOS-6, openSUSE_13.1, and xUbuntu_13.10 are available since v4.1.0 beta2.
 
 ## Debian
 Packages for Debian_7.0 (wheezy) and Debian_6.0 (squeeze) are available. Change first and second lines of following commands to match your version, then run as root:
@@ -17,7 +18,7 @@ If LightZone fails to start with **LC_JPEGException**, run following commands as
 and select java-7-openjdk-* to fix the problem.
 
 ## Ubuntu (and derivatives)
-Packages for 13.04 (raring), 12.10 (quantal), 12.04 (precise), 11.10 (oneiric) and 10.04 (lucid) are available.
+Packages for 13.10 (saucy), 13.04 (raring), 12.10 (quantal), 12.04 (precise), 11.10 (oneiric) and 10.04 (lucid) are available.
 Change first and second lines of following commands to match your version:
 
     sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/xUbuntu_13.04/Release.key | sudo apt-key add -
@@ -39,7 +40,7 @@ Packages for Fedora_19 and Fedora_18 are available. Change the first line of fol
     sudo yum install lightzone
 
 ## OpenSUSE
-Packages for openSUSE_Factory, openSUSE_Tumbleweed, openSUSE_12.3, and openSUSE_12.2 are available.
+Packages for openSUSE_Factory, openSUSE_Tumbleweed, openSUSE_13.1, openSUSE_12.3, and openSUSE_12.2 are available.
 Change first and second lines of following commands to match your version:
 
     sudo rpmkeys --import http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/openSUSE_12.3/repodata/repomd.xml.key
@@ -47,4 +48,7 @@ Change first and second lines of following commands to match your version:
     sudo zypper install lightzone
 
 ## CentOS
-Testing package for CentOS is not available for a technical reason, but stable (not bleeding-edge) version for CentOS 6 is available in [main repository](https://github.com/Aries85/LightZone/wiki/LightZone-4.0.0#centos). 
+Package for CentOS-6 is available:
+
+    sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/CentOS_CentOS-6/home:ktgw0316:LightZone:lightzone-testing.repo
+    sudo yum install lightzone
