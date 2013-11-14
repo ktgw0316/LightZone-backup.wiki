@@ -5,8 +5,8 @@
 ## Debian
 Packages for Debian_7.0 (wheezy) and Debian_6.0 (squeeze) are available. Change first and second lines of following commands to match your version, then run as root:
 
-    wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/Debian_7.0/Release.key | apt-key add -
     sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/Debian_7.0/ ./' > /etc/apt/sources.list.d/lightzone-testing.list" 
+    wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/Debian_7.0/Release.key | apt-key add -
     apt-get update 
     apt-get install lightzone
 
@@ -21,8 +21,8 @@ and select java-7-openjdk-* to fix the problem.
 Packages for 13.10 (saucy), 13.04 (raring), 12.10 (quantal), 12.04 (precise), 11.10 (oneiric) and 10.04 (lucid) are available.
 Change first and second lines of following commands to match your version:
 
-    sudo wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/xUbuntu_13.04/Release.key | sudo apt-key add -
     sudo sh -c "echo 'deb http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/xUbuntu_13.04/ ./' > /etc/apt/sources.list.d/lightzone-testing.list" 
+    wget -O - http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/xUbuntu_13.04/Release.key | sudo apt-key add -
     sudo apt-get update 
     sudo apt-get install lightzone
 
