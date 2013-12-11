@@ -11,11 +11,11 @@ Next, concatenate all property files into single file:
     ./tools/bin/lc-locale-flatten.sh > /tmp/source.properties
     cd ..
 
-Then translate the source.properties into target.properties. I recommend to use a translation memory software such as OmegaT.
+Then translate the source.properties into target.properties. I strongly recommend to use some translation memory software/service such as OmegaT or Google Translator Toolkit.
 
 After the translation completed, convert UTF-8 chars to ISO-8859-1 and redivide the file:
 
-    cd linux
+    cd lightcrafts
     native2ascii /tmp/target.properties | ./tools/bin/lc-locale-unflatten.sh (locale)
     cd ..
 
