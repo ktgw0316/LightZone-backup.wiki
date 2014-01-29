@@ -35,7 +35,7 @@ and select java-7-openjdk-* to fix the problem.
 ## Fedora
 Packages for Fedora_20, Fedora_19 and Fedora_18 are available. Change the first line of following commands to match your version:
 
-    sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/Fedora_19/home:ktgw0316:LightZone:lightzone-testing.repo
+    sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:/ktgw0316:/LightZone:/lightzone-testing/Fedora_20/home:ktgw0316:LightZone:lightzone-testing.repo
     sudo yum install lightzone
 
 ## OpenSUSE
