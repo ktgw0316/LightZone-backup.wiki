@@ -1,8 +1,6 @@
 ## v4.0.0
 
-
 ## v4.1.0~beta1
-
 
 ## v4.1.0~beta2
 ### Bug Fixes
@@ -11,6 +9,9 @@
 * NPE while zooming with mouse wheel (#87)
 * Artifacts in overexposed areas (#88)
 * Changed the package versioning rule
+
+## v4.1.0~beta3
+(This version is only for Mac OS X.)
 
 ## v4.1.0~beta4
 ### Bug Fixes
@@ -27,14 +28,14 @@
 
 ## v4.1.0~beta6
 ### Bug Fixes
-* Updated DCRaw to v9.20 (1.460)
 * Corrected names for some RAW Tone Curves and Styles
 * Suppressed creation of nested local cache dir
 * MacOSX - Fixed crash when opening via right-click menu
 * Decide max value for memory limit slider from -Xmx value
-* Fixed crash withTiled TIFF
+* Fixed crash with Tiled TIFF
 
 ### Improvements
+* Updated DCRaw to v9.20 (1.460)
 * Enabled up-resolution for edited image conversion
 * Disabled check for update
 * Added German translation (not completed yet)
