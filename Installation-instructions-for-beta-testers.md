@@ -1,6 +1,8 @@
   - This instruction is only for Linux beta testers. If you want to install stable version, please refer [the installation instruction for stable version](https://github.com/Aries85/LightZone/wiki/LightZone-4.0.0).
   - You don't have to remove settings for stable version to install the testing version. If you have both settings for stable and testing, the newest package will always overwrite older one. For example, 4.1.0 (stable) overwrites 4.1.0~beta1 (testing). 
 
+See http://software.opensuse.org/download/package?project=home:ktgw0316:LightZone:lightzone-testing&package=lightzone
+
 ## Debian
 Packages for Debian_7.0 (wheezy) and Debian_6.0 (squeeze) are available. Change first and second lines of following commands to match your version, then run as root:
 
