@@ -1,3 +1,33 @@
+## v4.1.0~beta8 (coming soon)
+### Bug Fixes
+* Wrong cropping on some portrait raw photos
+* Duplicated 'RAW Adjustment' tools issue
+* Wrong icon for 'RAW Adjustments V2'
+* Metadata info won't update when opening a file via other apps or via 'recent files' menu
+
+### Improvements
+* Supported new platforms
+  * FreeBSD: build and install (port files)
+  * OpenIndiana: build (ant)
+  * Arch Linux: package (PKGBUILD on OBS)
+* Added new Raw Tone Curves
+  * FUJIFILM X-E2
+  * FUJIFILM X20
+  * Kodak Z980
+  * Panasonic DMC-GF6
+  * Pentax 645D
+  * Pentax K100D Super
+  * Sony DSLR-A290
+  * Sony DSLR-A500
+  * Sony DSLR-A580
+  * Sony ILCE-3000
+  * Sony NEX-3
+  * Sony NEX-5
+  * SAMSUNG NX1000
+  * SAMSUNG NX20
+  * SAMSUNG NX200
+  * SAMSUNG NX300
+
 ## v4.1.0~beta7
 ### Bug Fixes
 * Wrong scale preview in Tools pane when zoom > 100% (#105)
