@@ -13,14 +13,11 @@
 * Added new Raw Tone Curves
   * FUJIFILM X-E2
   * FUJIFILM X20
-  * Kodak Z980
   * Panasonic DMC-GF6
   * Pentax 645D
   * Pentax K100D Super
   * Sony DSLR-A290
-  * Sony DSLR-A500
   * Sony DSLR-A580
-  * Sony ILCE-3000
   * Sony NEX-3
   * Sony NEX-5
   * SAMSUNG NX1000
