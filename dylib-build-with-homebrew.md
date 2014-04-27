@@ -5,7 +5,7 @@ Add
 
     ENV.append_to_cflags "-fexceptions"
 
-before `./configure` line.
+before `./configure` line. (The -fexceptions is here since our JPEG JNI code is C++ and uses exceptions. Since C code doesn't have exceptions on by default, we have to turn it on manually so exceptions can propagate through C functions.)
 
     brew install jpeg-turbo
     cp /usr/local/opt/jpeg-turbo/lib/libjpeg.8.dylib macosx/lib/
