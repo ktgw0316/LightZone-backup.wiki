@@ -2,7 +2,9 @@
     brew edit jpeg-turbo
 
 Add
+
     ENV.append_to_cflags "-fexceptions"
+
 before `./configure` line.
 
     brew install jpeg-turbo
