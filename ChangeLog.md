@@ -1,11 +1,12 @@
-## v4.1.0~beta8 (coming soon)
+## v4.1.0~beta8
 ### Bug Fixes
 * Wrong cropping on some portrait raw photos
 * Duplicated 'RAW Adjustment' tools issue
-* Wrong icon for 'RAW Adjustments V2'
+* Wrong icon for 'RAW Adjustments V2' and 'Black & White'
 * Metadata info won't update when opening a file via other apps or via 'recent files' menu
 
 ### Improvements
+* Multithreaded DCRaw with OpenMP (merged from dcraw_indi.c in UFRaw)
 * Supported new platforms
   * FreeBSD: build and install (port files)
   * OpenIndiana: build (ant)
@@ -24,6 +25,7 @@
   * SAMSUNG NX20
   * SAMSUNG NX200
   * SAMSUNG NX300
+* Link to prebuild static libs instead of building libjpeg, libtiff and zlib by ourself
 
 ## v4.1.0~beta7
 ### Bug Fixes
