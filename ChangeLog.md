@@ -25,7 +25,7 @@
   * SAMSUNG NX20
   * SAMSUNG NX200
   * SAMSUNG NX300
-* Link to prebuild static libs instead of building libjpeg, libtiff and zlib by ourself
+* Link to prebuild static libs instead of building libjpeg, libtiff and zlib by ourselves
 
 ## v4.1.0~beta7
 ### Bug Fixes
