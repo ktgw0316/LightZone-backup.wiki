@@ -15,6 +15,7 @@
   * Nikon D4S
   * Olympus E-M10
   * Sony DSLR-A500
+* Windows - Updated bundled JRE to 1.7.0_55
 
 ## v4.1.0~beta8
 ### Bug Fixes
