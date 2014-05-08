@@ -1,3 +1,15 @@
+## v4.1.0~beta9 (Coming soon)
+### Bug Fixes
+* libLCTIFF.dll dependency error on 32-bit Windows
+* libtiff warning dialogues on Windows
+* Tiff save/export failure
+
+### Improvements
+* Updated DCRaw to v9.21 (1.463)
+* Multithreaded Xtrans_interpolate in DCRaw with OpenMP (by @Yama1968)
+* Added new Raw Tone Curves
+  * ...
+
 ## v4.1.0~beta8
 ### Bug Fixes
 * Wrong cropping on some portrait raw photos
