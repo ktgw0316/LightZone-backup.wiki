@@ -11,7 +11,6 @@
   * Canon EOS 1200D / Rabel T5
   * FUJIFILM X-T1 (Updated)
   * Nikon Coolpix P340
-  * Nikon D3300
   * Nikon D4S
   * Olympus E-M10
   * Sony DSLR-A500
