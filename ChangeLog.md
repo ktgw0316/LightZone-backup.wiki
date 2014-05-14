@@ -3,6 +3,7 @@
 * libLCTIFF.dll dependency error on 32-bit Windows
 * libtiff warning dialogues on Windows
 * Tiff save/export failure
+* Non-ASCII metadata characters corruption
 
 ### Improvements
 * Updated DCRaw to v9.21 (1.463)
