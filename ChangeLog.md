@@ -1,4 +1,4 @@
-## v4.1.0~beta9 (Coming soon)
+## v4.1.0~beta9
 ### Bug Fixes
 * libLCTIFF.dll dependency error on 32-bit Windows
 * libtiff warning dialogues on Windows
