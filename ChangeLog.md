@@ -12,7 +12,7 @@
 
 ### Need tests
 * If there is a file name in commandline args, lightzone will open it. This means you can drag & drop a file on the LightZone shortcut icon and open it in Edit mode. (Note that currently you need to give a full-path if you are using a command line.)
-* To avoid long boot time on Windows, listFiles function was refactored. This possibly causes problems in displaying some folders in the folder tree on left pane in Browser.  
+* To avoid long boot time on Windows, listFiles function was refactored. This may causes problems on some folders in the folder tree on left pane in Browser.  
 
 ## v4.1.0~beta9
 ### Bug Fixes
