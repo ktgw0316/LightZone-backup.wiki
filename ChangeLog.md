@@ -10,9 +10,9 @@
 * Renamed the dcraw executable to "dcraw_lz"
 * Added two new dev-team members on splash screen
 
-### Need tests
+#### Need tests
 * If there is a file name in commandline args, lightzone will open it. This means you can drag & drop a file on the LightZone shortcut icon and open it in Edit mode.
-* To avoid long boot time on Windows, listFiles function was refactored. This may cause problems on some folders in the folder tree on left pane in Browser.  
+* To avoid long boot time on Windows, listFiles function was refactored. However, this change may cause problems on some folders in the folder tree on left pane in Browser. We need tests, especially on Vista.
 
 ## v4.1.0~beta9
 ### Bug Fixes
