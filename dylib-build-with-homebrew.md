@@ -21,3 +21,7 @@ Replace all `"jpeg"` occurrences with `"jpeg-turbo"`.
     install_name_tool -id libtiff.5.dylib lib/libtiff.5.dylib
     install_name_tool -change "/usr/local/opt/jpeg-turbo/lib/libjpeg.8.dylib" libjpeg.8.dylib lib/libjpeg.8.dylib
 
+## liblcms2.2.dylib
+    brew install lcms2
+    cp /usr/local/lib/liblcms2.2.dylib macosx/lib/
+    install_name_tool -id liblcms2.2.dylib lib/liblcms2.2.dylib
