@@ -1,4 +1,4 @@
-## v4.1.0~beta10 (Coming soon...)
+## v4.1.0~beta10
 ### Bug Fixes
 * Fixed race condition in parallelized dcraw
 * To avoid decoding problems on IPTC metadata tags, check IPTC_CODED_CHARACTER_SET before reading, and use UTF-8 for writing.
