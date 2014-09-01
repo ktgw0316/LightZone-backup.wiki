@@ -1,3 +1,14 @@
+## v4.1.0~beta11
+### Bug Fixes
+* dcraw_lz bugs
+  * NullPointerException in four color raws, e.g. some of Olympus .ORF files
+  * Green/black boxes on Fuji raws, caused by race conditions in xtrans_interpolate in dcraw_lz
+  * Purple/pink edge on Nikon D610 raws
+* NoClassDefFoundError in XMLUtils.java on Debian and Ubuntu when libsalan-java or libxalan2-java is installed
+
+### Improvements
+* Windows - Updated bundled JRE to 1.7.0_67
+
 ## v4.1.0~beta10
 ### Bug Fixes
 * Fixed race condition in parallelized dcraw
