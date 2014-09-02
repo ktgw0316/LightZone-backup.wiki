@@ -6,10 +6,10 @@ To read the instruction, click an icon for your distribution in http://software.
 ###  Supported Distributions
 * Arch Extra
 * CentOS: 6
-* Debian: 7.0 (wheezy), 6.0 (squeeze)
+* Debian: 7.0 (wheezy)
 * Fedora: 20, 19, 18
-* openSUSE: Factory, Tumbleweed, 13.1, 12.3, 12.2
-* Ubuntu: 14.04 (trusty), 13.10 (saucy), 13.04 (raring), 12.10 (quantal), 12.04 (precise)
+* openSUSE: Factory, Tumbleweed, 13.1, 12.3
+* Ubuntu: 14.04 (trusty)
 
 ### Note for Debian and Ubuntu
 If LightZone fails to start with **LC_JPEGException**, run following commands as root (or `sudo`):
