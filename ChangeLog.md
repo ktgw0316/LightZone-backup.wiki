@@ -1,3 +1,11 @@
+## v4.1.0~beta12
+### Improvements
+* OpenMP multithreading for Bayer demosicing
+* Changed colors of Sampler preview tab
+* Translation for some Tools
+* Workaround for crash on Arch Linux (Note: This is NOT LightZone's bug)
+* Linux - Changed directory structure
+
 ## v4.1.0~beta11
 ### Bug Fixes
 * dcraw_lz bugs
