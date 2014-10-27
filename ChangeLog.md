@@ -1,7 +1,7 @@
-## v4.1.0~beta13 (Coming soon...)
+## v4.1.0~beta13
 ### Improvements
 * Browser
-  * Enable Ctrl-Shift-Click to select multiple thumbnails
+  * Ctrl-Shift-Click to select multiple thumbnails
   * Enable horizontal scroll on Info tab to show long lines
 * Editor
   * Panning with Ctrl-drag in Editor mode
@@ -9,7 +9,7 @@
     * Click to change rotation grid origin 
     * Rotation with mouse wheel
 * MacOSX
-  * Enabled full-screen on >= 10.7 Lion
+  * Enabled full-screen on OS X 10.7 Lion or newer
 * Windows
   * Updated bundled JRE to 1.7.0_72
   * Workaround for crash opening an image from context menu (#131)
