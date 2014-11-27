@@ -19,3 +19,6 @@ From next time, you only need to open the project file in the local folder. Omeg
 2. Translate some sentences.
 3. "Project" > "Save" to save your change to both the remote git server and local folder.
 
+### Note for dev-team
+* source/lightcrafts/help/English/LightZoneTOC.xml need to be translated manually, because OmegaT doesn't recognize its format.
+* Folder name of target/lightcrafts/help/English need to be changed appropriate language name before merged into source code.
