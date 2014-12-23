@@ -1,3 +1,18 @@
+## v4.1.0~beta14 (coming soon...)
+### Bug Fixes
+* Editor
+  * Dysfunction of shortcut keys, especially Ctrl-r for region mode
+  * 1:1 cropping makes a non-square result (#135)
+  * Remove AutoSave checkbox from Save/SaveAs/Cancel/DoNotSave dialog
+
+### Improvements
+* MacOSX
+  * Enable HiDPI retina mode
+* l10n
+  * Internationalize help build files
+  * Add Japanese and Spanish help (not completed yet)
+  * Add Danish, Dutch and French UI
+
 ## v4.1.0~beta13
 ### Improvements
 * Browser
@@ -10,6 +25,7 @@
     * Rotation with mouse wheel
 * MacOSX
   * Enabled full-screen on OS X 10.7 Lion or newer
+  * Fix crush on Yosemite
 * Windows
   * Updated bundled JRE to 1.7.0_72
   * Workaround for crash opening an image from context menu (#131)
