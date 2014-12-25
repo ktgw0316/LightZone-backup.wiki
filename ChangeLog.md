@@ -1,4 +1,4 @@
-## v4.1.0~beta14 (coming soon...)
+## v4.1.0~beta14
 ### Bug Fixes
 * Editor
   * Dysfunction of shortcut keys, especially Ctrl-r for region mode
