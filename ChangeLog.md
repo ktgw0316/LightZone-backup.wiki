@@ -9,7 +9,7 @@
 * MacOSX
   * Enable HiDPI retina mode
 * Linux
-  * Move Template folder from ~/LightZone/ to ~/.local/share/
+  * Move Template folder from ~/LightZone/ to ~/.local/share/ (#134)
 * l10n
   * Internationalize help build files
   * Add Japanese and Spanish help (not completed yet)
