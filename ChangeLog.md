@@ -8,6 +8,8 @@
 ### Improvements
 * MacOSX
   * Enable HiDPI retina mode
+* Linux
+  * Move Template folder from ~/LightZone/ to ~/.local/share/
 * l10n
   * Internationalize help build files
   * Add Japanese and Spanish help (not completed yet)
