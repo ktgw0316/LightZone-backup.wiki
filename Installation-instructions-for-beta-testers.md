@@ -6,8 +6,8 @@ To read the instruction, click an icon for your distribution in http://software.
 ###  Supported Distributions
 * Arch Extra
 * Debian: 7.0 (wheezy)
-* Fedora: 20, 19, 18
-* openSUSE: Factory, Tumbleweed, 13.2, 13.1, 12.3
+* Fedora: 21, 20
+* openSUSE: Factory, Tumbleweed, 13.2, 13.1
 * Ubuntu: 14.10 (utopic), 14.04 (trusty), 12.04 (precise)
 
 ### Note for Debian and Ubuntu
