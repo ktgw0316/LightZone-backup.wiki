@@ -1,3 +1,38 @@
+## v4.1.0~rc1 (Coming soon...)
+### Bug Fixes
+* Region diameter should never be zero (#123)
+* Cannot moving through thumnails with arrow keys
+* ToolStack dragging needs two click (This is a bug in Java8, not LZ itself)
+* Cannot clear cache files
+* 'Triangle' shapes on sparse histogram
+* Wrong black level for Nikon 12-bit .nef that causes too green output (This is a bug in DCRaw, not LZ itself)
+
+### Improvements
+* Update to dcraw 9.23 (1.468)
+* New raw tone curves
+  * CANON EOS 7D MARK II
+  * CANON POWERSHOT G7 X
+  * FUJIFILM FINEPIX S1
+  * FUJIFILM X100T
+  * FUJIFILM X30
+  * NIKON 1 V3
+  * NIKON D750
+  * NIKON D810
+  * OLYMPUS E-PL7
+  * PANASONIC DMC-FZ1000
+  * PANASONIC DMC-LX100
+  * SAMSUNG NX MINI
+  * SAMSUNG NX1
+  * SAMSUNG NX10
+  * SONY DSC-RX100M3
+  * SONY ILCE-5000
+  * SONY ILCE-5100
+  * SONY ILCE-6000
+  * SONY ILCE-QX1
+* l10n
+  * Add Danish, Dutch and French Help
+  * Adjust UI spacings
+
 ## v4.1.0~beta14
 ### Bug Fixes
 * Editor
