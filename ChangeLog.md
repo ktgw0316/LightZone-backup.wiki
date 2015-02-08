@@ -1,4 +1,4 @@
-## v4.1.0~rc1 (Coming soon...)
+## v4.1.0~rc1
 ### Bug Fixes
 * Region diameter should never be zero (#123)
 * Cannot moving through thumnails with arrow keys
