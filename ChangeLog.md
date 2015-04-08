@@ -247,5 +247,44 @@
 * Changed the package versioning rule
 
 ## v4.1.0~beta1
+* Add new Raw Tone Curves:
+  * Canon:
+                 EOS&nbsp;1D-X,
+                 EOS&nbsp;6D,
+                 EOS&nbsp;100D&nbsp;/&nbsp;SL1&nbsp;/&nbsp;X7,
+                 EOS&nbsp;700D&nbsp;/&nbsp;T5i&nbsp;/&nbsp;X7i,
+                 Powershot&nbsp;G12
+  * Epson:
+                 R-D1
+  * Fujifilm: X100s
+  * Nikon:
+                 1&nbsp;S1,
+                 1&nbsp;J3,
+                 1&nbsp;V2,
+                 Coolpix&nbsp;A,
+                 D600,
+                 D800,
+                 D800E,
+                 D5200,
+                 D7100
+  * Olympus:
+                 E-P3,
+                 E-PL1S,
+                 E-PL2,
+                 E-PL3,
+                 E-PM1,
+                 XZ-1,
+                 XZ-2
+   * Panasonic:
+                 FZ200
+   * Pentax:
+                 K-5&nbsp;II,
+                 K-5&nbsp;IIs
+   * Samsung:
+                 EX2F
+   * Sony:
+                 A99,
+                 NEX-3N,
+                 NEX-C3
 
 ## v4.0.0
