@@ -1,3 +1,9 @@
+## v4.1.1
+### Bug Fix
+* Minimum right pane width was too narrow
+* LCMS library name conflicts with Java 8's LCMS library
+* Windows - Maximum value of Memory Limit slider in Preference shrinks over time
+
 ## v4.1.0
 ### User Interface
 * You can now open an image via command line, OS context menu, or drag & drop on LightZone shortcut icon.
