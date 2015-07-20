@@ -1,18 +1,18 @@
-## v4.1.1
+## v4.1.2
 ### Bug Fixes
-* Corrected max thumb X in RangeSelector
-* Updated color selection of tools when earlier tool is modified
-* Windows - Limit max heap to 1024MiB on 32bit build
+* Highlights were excluded when luminosity selection was set for highlights and set back to maximum
+* Color selection of a tool was not updated if modification occurred earlier in the tool stack
+* Windows - Limit max heap to 1024 MiB on 32 bit build
 
 ### Improvements
-* Fixed a DCRaw vulnerability
-* Replace non-free color profiles with OpenICC ones
+* Fixed a DCRaw vulnerability. See [pull request #1](https://github.com/ktgw0316/LightZone/pull/1).
+* Replaced non-free color profiles with OpenICC ones
 * Linux
   * Added libgomp1 in dependency on Debian and Ubuntu
   * Removed libmlib_jai.so, which is not open-source
 * Windows
-  * Log and use full-path to jvm.dll
-  * Update bundled JRE to 1.8.0_51
+  * Use full-path to jvm.dll. The path will be logged in Documents\LightZone\LightZone.log.
+  * Updated bundled JRE to 1.8.0_51
 
 ## v4.1.1
 ### Bug Fixes
