@@ -1,3 +1,20 @@
+## v4.1.3
+### Bug Fixes
+* Metadata warnings in Olympus raw files
+
+### Improvements
+* Updated DCRaw to v9.26 (1.476)
+* Add new Raw Tone Curves:
+  * Canon: EOS 5DS, EOS M3, EOS 750D (T6i), EOS 760D (T6s)
+  * Fujifilm: X-A2, X-E2 (Updated)
+  * Nikon: D5500, D7200, D3100 (Updated), D3200 (Updated)
+  * Olympus: TG-4
+  * Pentax: K-S2
+  * Samsung: NX500
+  * Sony: ILCE-7 II
+* Get a lens name from EXIF metadata
+* Linux - Support CentOS 7
+
 ## v4.1.2
 ### Bug Fixes
 * Highlights were excluded when luminosity selection was set for highlights and set back to maximum
