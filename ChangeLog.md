@@ -12,6 +12,7 @@
   * Pentax: K-S2
   * Samsung: NX500
   * Sony: ILCE-7 II
+* Add new "Effects;Negative" style
 * Get a lens name from EXIF metadata
 * Linux - Support CentOS 7
 
