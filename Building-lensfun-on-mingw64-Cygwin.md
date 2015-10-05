@@ -11,3 +11,4 @@
 1. `cmake -DLENSFUN_INSTALL_PREFIX=/usr/x86_64-w64-mingw32/sys-root/mingw ..`
 1. `make`
 1. `make install`
+1. Fix paths in the file `/usr/x86_64-w64-mingw32/sys-root/mingw/lib/pkgconfig/lensfun.pc`.
