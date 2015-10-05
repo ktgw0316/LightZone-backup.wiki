@@ -8,7 +8,6 @@
 1. `export GLIB2_GLIB2CONFIG_INCLUDE_PATH=/usr/x86_64-w64-mingw32/sys-root/mingw/lib/glib-2.0/include/`
 1. `export CC=/usr/bin/x86_64-w64-mingw32-gcc`
 1. `export CXX=/usr/bin/x86_64-w64-mingw32-g++`
-1. `cmake ..`
+1. `cmake -DLENSFUN_INSTALL_PREFIX=/usr/x86_64-w64-mingw32/sys-root/mingw ..`
 1. `make`
 1. `make install`
-
