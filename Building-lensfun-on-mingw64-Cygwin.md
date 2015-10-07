@@ -8,7 +8,9 @@
 1. `export GLIB2_GLIB2CONFIG_INCLUDE_PATH=/usr/x86_64-w64-mingw32/sys-root/mingw/lib/glib-2.0/include/`
 1. `export CC=/usr/bin/x86_64-w64-mingw32-gcc`
 1. `export CXX=/usr/bin/x86_64-w64-mingw32-g++`
-1. `cmake -DLENSFUN_INSTALL_PREFIX=/usr/x86_64-w64-mingw32/sys-root/mingw -DLENSFUN_WINDOWS_DATADIR=share/lensfun ..` (Note: The path `LENSFUN_WINDOWS_DATADIR` is relative to the location where the lensfun.dll will be installed.)
+1. `cmake -DLENSFUN_INSTALL_PREFIX=/usr/x86_64-w64-mingw32/sys-root/mingw ..`
+1. Modify `#define CONF_DATADIR ` in config.h (line 18) to relative path to the location where the cyglensfun-1.dll will be installed, e.g. `share/lensfun`. Note: Setting `cmake -DLENSFUN_WINDOWS_DATADIR=...` doesn't work on mingw64.
 1. `make`
 1. `make install`
 1. Fix paths in the file `/usr/x86_64-w64-mingw32/sys-root/mingw/lib/pkgconfig/lensfun.pc`.
+1. Copy `/usr/x86_64-w64-mingw32/sys-root/mingw/share/lensfun/version_1` directory under your `CONF_DATADIR` path.
