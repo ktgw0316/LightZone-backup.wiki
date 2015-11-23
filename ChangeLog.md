@@ -1,10 +1,25 @@
+## v4.1.4
+### Bug Fixes
+* ToolStack dragging failure on Java8
+* Null pointer exceptions when getting icc color profiles
+* Strength of High Pass Filter tool was wrong when zoom scale was not 1:1
+
+### Improvements
+* ZoneFinder shows Zones at selected ZoneMapper now, without affected by subsequent tools
+* Set different icons for older ToneMapper tools
+* Enabled mouse wheel to choose a Blending Mode
+* Updated raw tone curve for Nikon D5300
+* Windows
+  * Localized menus in installer dialog
+  * Updated bundeld JRE to 1.8.0_66
+
 ## v4.1.3
 ### Bug Fixes
 * Metadata warnings in Olympus raw files
 
 ### Improvements
 * Updated DCRaw to v9.26 (1.476)
-* Add new Raw Tone Curves:
+* Added new Raw Tone Curves:
   * Canon: EOS 5DS, EOS M3, EOS 750D (T6i), EOS 760D (T6s)
   * Fujifilm: X-A2, X-E2 (Updated)
   * Nikon: D5500, D7200, D3100 (Updated), D3200 (Updated)
@@ -12,7 +27,7 @@
   * Pentax: K-S2
   * Samsung: NX500
   * Sony: ILCE-7 II
-* Add new "Effects;Negative" style
+* Added new "Effects;Negative" style
 * Get a lens name from EXIF metadata
 * Linux - Support CentOS 7
 
