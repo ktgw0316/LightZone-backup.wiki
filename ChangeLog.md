@@ -1,3 +1,12 @@
+## v4.1.5
+### Bug Fixes
+* ConcurrentModificationException and ArrayIndexOutOfBoundsException on OpenJDK (#164)
+* Correct focal length metadata calculation for Pentax cameras
+
+### Improvements
+* Updated Danish translations
+* When a startup crash dialog appears, dispose splash window that can conceal the dialog
+
 ## v4.1.4
 ### Bug Fixes
 * ToolStack dragging failure on Java8
