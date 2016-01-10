@@ -2,10 +2,13 @@
 ### Bug Fixes
 * ConcurrentModificationException and ArrayIndexOutOfBoundsException on OpenJDK (#164)
 * Correct focal length metadata calculation for Pentax cameras
+* Added jar files to fix missing laf-widget issue on Ubuntu Linux
 
 ### Improvements
-* Updated Danish translations
+* Updated Danish and Japanese translations
 * When a startup crash dialog appears, dispose splash window that can conceal the dialog
+* Recognize .iiq files from Phase One cameras as TIFF files
+* Add ebuild script for Gentoo Linux. Copy ``linux/lightzone-9999.ebuild`` under ``/usr/local/portage/media-gfx/lightzone/``, then ``sudo ebuild lightzone-9999.ebuild manifest clean merge`` to download, build and install lightzone.
 
 ## v4.1.4
 ### Bug Fixes
