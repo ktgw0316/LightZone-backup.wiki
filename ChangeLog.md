@@ -1,3 +1,31 @@
+## v4.1.6 (Coming soon...)
+### Bug Fixes
+* Append extension on exported file name
+* Show unknown aperture/shutter values as a question mark
+
+### Improvements
+* l10n - New Italian translation by Giorgia Dessì
+* Added 5 types of crop overlays (Rule of Third, Golden Triangles, Golden Ratio, Fibonacci Spiral, and Diagonal). Using mouse click in crop mode to toggle different overlays and space key to switch different orientations for golden triangle and Fibonacci spiral.
+* Updated DCRaw to v9.27 (1.477)
+* Added new Raw Tone Curves:
+  * CANON: EOS 80D, EOS M10, EOS-1D X MARK II, EOS REBEL T6, POWERSHOT G3 X, POWERSHOT G5 X, POWERSHOT G9 X, POWERSHOT SX60 HS
+  * FUJIFILM: X70, X-PRO2, X-T10
+  * NIKON: D5, D500, 1 J5
+  * OLYMPUS: E-M10MARKII, E-M5MARKII, AIR-A01, PEN-F
+  * PANASONIC: DMC-CM1, DMC-FZ300, DMC-G7, DMC-GX8
+  * PENTAX: K-1, K-3 II
+  * RICOH: GR II
+  * SONY: ILCA-77M2, ILCE-7RM2, ILCE-7S, DSC-RX10M2, DSC-RX1RM2, DSC-RX100M4
+* Parallelized some of JAI OpImage functions. This will speed up opening an image for editor mode.
+* Linux
+  * Support PowerPC build (experimental)
+  * Support HiDPI mode on JRE9 (experimental)
+* Mac OS X
+  * Support build on El Capitan (experimental)
+  * Fixed build errors on Snow Leopard
+* Windows
+  * Updated bundeld JRE to 1.8.0_92
+
 ## v4.1.5
 ### Bug Fixes
 * ConcurrentModificationException and ArrayIndexOutOfBoundsException on OpenJDK (#164)
