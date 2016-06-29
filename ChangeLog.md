@@ -1,4 +1,4 @@
-## v4.1.6 (Coming soon...)
+## v4.1.6
 ### Bug Fixes
 * Append extension on exported file name
 * Show unknown aperture/shutter values as a question mark
