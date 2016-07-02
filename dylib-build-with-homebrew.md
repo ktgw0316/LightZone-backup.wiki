@@ -29,5 +29,5 @@ Replace all `"jpeg"` occurrences with `"jpeg-turbo"`.
 ## libiomp5.dylib
     brew install clang-omp++
     cp /usr/local/opt/libiomp/lib/libiomp5.dylib macosx/lib/x86_64/
-    install_name_tool -id libiomp5dylib macosx/lib/x86_64/libiomp5.dylib
+    install_name_tool -id libiomp5.dylib macosx/lib/x86_64/libiomp5.dylib
     install_name_tool -change "/usr/local/opt/libiomp/lib/libiomp5.dylib" libiomp5dylib macosx/lib/x86_64/libiomp5.dylib
