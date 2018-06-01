@@ -6,8 +6,9 @@ For general discussion, visit the user forum on [the LightZone Project](www.ligh
 * Windows & macOS: The installer packages are available from [release](release) page.
 * Linux:
   * Ubuntu: [Official PPA](https://launchpad.net/~lightzone-team/+archive/ubuntu/lightzone) is available.
-  * Arch Linux: Install ``aur/lightzone-git`` package using ``yaourt -S lightzone-git`` command (it will compile the latest source code).
-  * Other distributions: See [installation instruction on OBS](https://software.opensuse.org/download/package?project=home:ktgw0316:LightZone&package=lightzone).
+  * Arch: Install ``aur/lightzone-git`` package using ``yaourt -S lightzone-git`` command (it will compile the latest source code).
+  * Gentoo: See an [instruction on the user forum](http://www.lightzoneproject.org/lorum/install-lightzone-gentoo).
+  * Other distributions: See [installation instruction](https://software.opensuse.org/download/package?project=home:ktgw0316:LightZone&package=lightzone) on OpenSuse Build Service.
 * FreeBSD: You can compile and install ``lightzone`` via Ports.
 
 ## Info for developers (outdated)
