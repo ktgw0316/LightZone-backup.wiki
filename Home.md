@@ -3,7 +3,7 @@ LightZone (www.lightzoneproject.org) is a professional-level digital darkroom an
 For general discussion, visit the user forum on [the LightZone Project](www.lightzoneproject.org).
 
 ## Download and install
-* Windows & macOS: The installer packages are available from [release](release) page.
+* Windows & macOS: The installer packages are available from [Release](https://github.com/ktgw0316/LightZone/releases) page.
 * Linux:
   * Ubuntu: [Official PPA](https://launchpad.net/~lightzone-team/+archive/ubuntu/lightzone) is available.
   * Arch: Install ``aur/lightzone-git`` package using ``yaourt -S lightzone-git`` command (it will compile the latest source code).
