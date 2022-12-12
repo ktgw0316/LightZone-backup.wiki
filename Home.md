@@ -1,6 +1,6 @@
-LightZone (https://www.lightzoneproject.org) is a professional-level digital darkroom and photo editor for Mac, Windows, and Linux.
+LightZone is a professional-level digital darkroom and photo editor for Mac, Windows, and Linux.
 
-For general discussion, visit the user forum on [the LightZone Project](https://www.lightzoneproject.org).
+For general discussion, visit the discussion forum on [Pixls.us](https://discuss.pixls.us/).
 
 ## Download and install
 * Windows & macOS: The installer packages are available from [Release](https://github.com/ktgw0316/LightZone/releases) page.
